@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.bak
+reports/
+out/
+plan.csv
